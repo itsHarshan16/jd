@@ -54,3 +54,7 @@ python command not found fx
 Delete the image and pull from the Registry
 ------------------------------------------------------------------
 docker pull localhost:5000/anil-demo-app:1
+
+#registry create : docker run -d -p 5000:5000 --restart=always --name local-registry registry:2
+#to show print : 
+docker run --rm localhost:5000/abh-app:2
